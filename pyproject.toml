@@ -1,0 +1,22 @@
+[project]
+name = "trident-rag"
+version = "1.0.0"
+description = "Hybrid, agentic, multimodal RAG that runs fully locally"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["trident"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 160
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "B008", "UP037", "UP006", "UP035", "UP007", "E731", "B905", "B007", "B023"]

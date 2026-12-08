@@ -1,0 +1,15 @@
+# Core (no compiled build steps: wheels only)
+numpy>=1.26
+requests>=2.31
+pypdf>=4.0
+beautifulsoup4>=4.12
+lxml>=5.0
+python-docx>=1.1
+python-dotenv>=1.0
+ddgs>=9.0
+
+# Interfaces
+streamlit>=1.40
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9

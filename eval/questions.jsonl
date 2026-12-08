@@ -1,0 +1,26 @@
+{"q": "What baud rate is safest for flashing the NodeMCU?", "doc": "nodemcu_guide.md", "gold": "115200", "answer": "115200 baud is the safest baud rate for flashing the NodeMCU."}
+{"q": "Why won't my NodeMCU connect to my 5 GHz router?", "doc": "nodemcu_guide.md", "gold": "2.4 GHz networks", "answer": "The ESP8266 only supports 2.4 GHz networks, so a 5 GHz-only router will never connect."}
+{"q": "Which pin is the onboard LED and is it active low?", "doc": "nodemcu_guide.md", "gold": "active-low", "answer": "The onboard LED is on pin D4 (GPIO2) and it is active-low, so writing LOW turns it on."}
+{"q": "How do I fix the watchdog timer reset on ESP8266?", "doc": "nodemcu_guide.md", "gold": "watchdog timer reset", "answer": "A watchdog timer reset means your loop blocks for too long; add yield or delay(0) inside long loops."}
+{"q": "How wide are the shipping lanes in the Strait of Hormuz?", "doc": "hormuz_brief.txt", "gold": "three kilometres wide", "answer": "The shipping lanes are only three kilometres wide in each direction."}
+{"q": "How much of the world's oil goes through the strait?", "doc": "hormuz_brief.txt", "gold": "one fifth", "answer": "Roughly one fifth of the world's oil consumption passes through the strait each day."}
+{"q": "What happened to Iran Air Flight 655?", "doc": "hormuz_brief.txt", "gold": "Iran Air Flight 655", "answer": "Iran Air Flight 655 was mistakenly shot down by the cruiser USS Vincennes in 1988."}
+{"q": "What would be the slowest part of recovery after mining the strait?", "doc": "hormuz_brief.txt", "gold": "Mine clearing", "answer": "Mine clearing would be the slowest part of recovery, since each mine must be located and neutralised individually."}
+{"q": "What does exit code 137 mean for a pod?", "doc": "kubernetes_runbook.md", "gold": "OOMKilled", "answer": "Exit code 137 means the container was killed for exceeding its memory limit (OOMKilled)."}
+{"q": "How do I roll back a deployment to revision 2?", "doc": "kubernetes_runbook.md", "gold": "--to-revision=2", "answer": "Run kubectl rollout undo deployment/<name> --to-revision=2."}
+{"q": "What causes ImagePullBackOff?", "doc": "kubernetes_runbook.md", "gold": "cannot download the container image", "answer": "ImagePullBackOff means the node cannot download the container image."}
+{"q": "How do I free disk on a NotReady node?", "doc": "kubernetes_runbook.md", "gold": "crictl rmi --prune", "answer": "Clear old images with crictl rmi --prune, since disk pressure above 85 percent is a common cause."}
+{"q": "How many days of annual leave do employees get?", "doc": "employee_handbook.md", "gold": "24 days", "answer": "Full-time employees receive 24 days of paid annual leave per year."}
+{"q": "How many unused leave days can be carried over?", "doc": "employee_handbook.md", "gold": "Up to 5 unused days", "answer": "Up to 5 unused days may be carried over into the next year."}
+{"q": "What is the daily meal reimbursement limit when travelling?", "doc": "employee_handbook.md", "gold": "45 dollars per day", "answer": "Meals while travelling are reimbursed up to 45 dollars per day."}
+{"q": "How long is parental leave for primary caregivers?", "doc": "employee_handbook.md", "gold": "20 weeks", "answer": "Primary caregivers receive 20 weeks of fully paid parental leave."}
+{"q": "How long is the probation period?", "doc": "employee_handbook.md", "gold": "six months", "answer": "The probation period is six months."}
+{"q": "Why is the film title spelled happyness with a y?", "doc": "pursuit_of_happyness.txt", "gold": "mural at his son's daycare", "answer": "The y comes from a mural at his son's daycare, where the word happiness was written with a y."}
+{"q": "What does Chris do to impress a client in the taxi?", "doc": "pursuit_of_happyness.txt", "gold": "Rubik's cube", "answer": "He solves a Rubik's cube during a shared taxi ride, which impresses the executives."}
+{"q": "Why did Chris skip lunch breaks?", "doc": "pursuit_of_happyness.txt", "gold": "refuses to take lunch breaks", "answer": "He refuses to take lunch breaks so that he can make more phone calls to clients."}
+{"q": "What error caused the 503 on POST /charge?", "doc": "app.log", "gold": "PoolTimeout", "answer": "A PoolTimeout (no free connections) caused the 503 on POST /charge."}
+{"q": "How did the connection pool problem get resolved?", "doc": "app.log", "gold": "Pool size increased from 50 to 100", "answer": "The autoscaler increased the pool size from 50 to 100 and the error rate recovered."}
+{"q": "Which country did Mei Tanaka order from?", "doc": "orders.csv", "gold": "Mei Tanaka", "answer": "Mei Tanaka ordered from Japan."}
+{"q": "How many USB-C Docks did Rahul Iyer order?", "doc": "orders.csv", "gold": "Rahul Iyer", "answer": "Rahul Iyer ordered 3 USB-C Docks."}
+{"q": "What is the company's policy on working abroad for more than two weeks?", "doc": "employee_handbook.md", "gold": "more than 14 days requires approval from HR", "answer": "Working from another country for more than 14 days requires approval from HR because of tax and visa implications."}
+{"q": "Which hardware survives only if you hold the FLASH button during upload?", "doc": "nodemcu_guide.md", "gold": "hold the FLASH button", "answer": "Hold the FLASH button while the upload starts to fix espcomm_upload_mem failed on the NodeMCU."}

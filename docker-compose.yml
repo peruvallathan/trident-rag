@@ -1,0 +1,42 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes: [ollama:/root/.ollama]
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+    # GPU (NVIDIA): uncomment
+    # deploy: {resources: {reservations: {devices: [{driver: nvidia, count: all, capabilities: [gpu]}]}}}
+
+  models:  # one-shot: pulls the models, then exits
+    image: ollama/ollama:latest
+    depends_on: {ollama: {condition: service_healthy}}
+    environment: {OLLAMA_HOST: "http://ollama:11434"}
+    entrypoint: ["/bin/sh", "-c", "ollama pull llama3.2 && ollama pull nomic-embed-text"]
+    restart: "no"
+
+  api:
+    build: {context: ., args: {WITH_MEDIA: "true"}}
+    environment: &env
+      OLLAMA_URL: http://ollama:11434
+      TRIDENT_DATA_DIR: /data
+      TRIDENT_API_KEY: ${TRIDENT_API_KEY:-}
+    volumes: [trident-data:/data]
+    ports: ["8000:8000"]
+    depends_on: {ollama: {condition: service_healthy}}
+    restart: unless-stopped
+
+  ui:
+    build: {context: ., args: {WITH_MEDIA: "true"}}
+    command: ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    environment: *env
+    volumes: [trident-data:/data]
+    ports: ["8501:8501"]
+    depends_on: {ollama: {condition: service_healthy}}
+    restart: unless-stopped
+
+volumes:
+  ollama:
+  trident-data:

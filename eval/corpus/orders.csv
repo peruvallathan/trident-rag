@@ -1,0 +1,9 @@
+order_id,customer,product,quantity,unit_price,country
+1001,Asha Menon,Standing Desk,1,420.00,India
+1002,Lars Becker,Monitor Arm,2,89.50,Germany
+1003,Mei Tanaka,Mechanical Keyboard,1,135.00,Japan
+1004,Olivia Grant,Standing Desk,2,420.00,United Kingdom
+1005,Rahul Iyer,USB-C Dock,3,110.00,India
+1006,Sofia Rossi,Monitor Arm,1,89.50,Italy
+1007,Chen Wei,Mechanical Keyboard,2,135.00,China
+1008,Liam Walsh,USB-C Dock,1,110.00,Ireland

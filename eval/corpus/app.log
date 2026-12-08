@@ -1,0 +1,13 @@
+2026-03-14 02:11:07 INFO  payments-api Started server on port 8080
+2026-03-14 02:11:09 INFO  payments-api Connected to postgres at db-primary:5432
+2026-03-14 03:42:18 WARN  payments-api Connection pool at 92% capacity (46/50)
+2026-03-14 03:44:51 ERROR payments-api Timeout waiting for connection from pool after 30000ms
+Traceback (most recent call last):
+  File "/srv/app/db.py", line 88, in acquire
+    conn = pool.get(timeout=30)
+  File "/srv/app/pool.py", line 41, in get
+    raise PoolTimeout("no free connections")
+PoolTimeout: no free connections
+2026-03-14 03:44:52 ERROR payments-api Request POST /charge failed with status 503
+2026-03-14 03:50:00 INFO  payments-api Pool size increased from 50 to 100 by autoscaler
+2026-03-14 03:52:33 INFO  payments-api Recovered; error rate back to 0.1%
